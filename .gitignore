@@ -1,0 +1,21 @@
+# Odoo
+*.pyc
+__pycache__/
+*.log
+
+# Odoo runtime
+.odoo
+*.sqlite
+*.db
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
